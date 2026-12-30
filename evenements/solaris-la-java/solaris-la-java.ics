@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Elysium//elys1um.fr//FR
+BEGIN:VEVENT
+UID:solaris-2027-01-08@elys1um.fr
+DTSTAMP:20261230T000000Z
+DTSTART:20270108T224500Z
+DTEND:20270109T060000Z
+SUMMARY:Solaris by Elysium
+LOCATION:La Java\, 105 rue du Faubourg du Temple\, 75010 Paris
+URL:https://elys1um.fr/evenements/solaris-la-java/
+END:VEVENT
+END:VCALENDAR
