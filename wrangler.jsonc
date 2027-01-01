@@ -1,0 +1,6 @@
+{
+  // Hébergement Cloudflare : site statique, sans build. Le nom doit rester celui du Worker.
+  "name": "elys1um",
+  "compatibility_date": "2026-12-17",
+  "assets": { "directory": "./" }
+}
